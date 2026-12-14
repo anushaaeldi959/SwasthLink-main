@@ -1,0 +1,28 @@
+.vercel
+.env*
+
+# Dependencies and build files
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Backup and archive files
+_integration_backup/
+app.zip
+server-old-backup.js
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Temporary and editor files
+.vscode/
+supabase/.temp/
+
+# Backup files
+**/*.backup.ts
+
+# Local testing files
+patient/integration-user-main/Flashcards/flash-swipe-glow-51-main/test-telugu.html
